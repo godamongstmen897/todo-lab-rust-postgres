@@ -1,0 +1,5 @@
+target
+.cargo-home
+.git
+.env
+README.md
